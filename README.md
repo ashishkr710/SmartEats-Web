@@ -2,7 +2,7 @@
 
 > **SmartEats** is a modern, AI-powered food delivery platform built for speed, reliability, and an exceptional user experience. This repository contains the **Frontend Web Application** powered by Next.js 15, React 19, and Tailwind CSS.
 
-![SmartEats Web Dashboard](https://via.placeholder.com/1200x600?text=SmartEats+Platform+Dashboard)
+![SmartEats Web Dashboard](./public/dashboard-preview.png)
 
 ## 🌟 Key Features
 
